@@ -3,6 +3,6 @@ A simple online store web interface
 
 
 Languages
--HTML
--CSS
+ HTML
+ CSS
  
