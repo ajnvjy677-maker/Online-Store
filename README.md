@@ -20,8 +20,8 @@ It is a website interface developed by me, with a header, main section, and foot
 ## Screenshot
 
 ![Home Page](Screenshot/Screenshot%202026-12-20%20094726.png)
-![Home Page](Screenshot/Screenshot 2026-12-20 094801.png)
-![Home Page](Screenshot/Screenshot 2026-12-20 094915.png)
-![Home Page](Screenshot/Screenshot 2026-12-20 094937.png)
-![Home Page](Screenshot/Screenshot 2026-12-20 094950.png)
+![Home Page](Screenshot/Screenshot%202026-12-20%20094801.png)
+![Home Page](Screenshot/Screenshot%202026-12-20%20094915.png)
+![Home Page](Screenshot/Screenshot%202026-12-20%20094937.png)
+![Home Page](Screenshot/Screenshot%202026-12-20%20094950.png)
 
