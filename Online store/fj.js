@@ -67,6 +67,7 @@ async function adddate(params) {
         const imgtag = document.createElement('img')
         addarticle.appendChild(imgtag)
         imgtag.src = pro.image
+        imgtag.classList.add("imgsize")
         const title = document.createElement('h3')
         addarticle.appendChild(title)
         title.innerHTML = pro.title
